@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "hrms time logger",
+  "description": "An extension to calculate you effective time",
+  "version": "1.0",
+  "action": {
+    "default_icon": "/images/time.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+B",
+        "mac": "Command+B"
+      }
+    }
+  }
+}
